@@ -861,5 +861,9 @@
       ],
       "conclusion": "Le INCELLDERM Dermatology First Package EX démontre un fort potentiel en tant qu'alternative botanique au rétinol au Chili, particulièrement auprès des utilisateurs légers de rétinol et des patients post-procédure. Avec un NPS de 5,5 et un taux de satisfaction Top-2-Box de 54,3 %, le produit répond aux normes dermatologiques de base. Cependant, le succès dépend de l'adresse de deux vulnérabilités clés : le manque perçu d'immédiateté des résultats par rapport au rétinol et la faible crédibilité de la technologie 'Giant BYoungPool'. La communication stratégique doit pivoter vers la mise en avant de l'efficacité prouvée de la Madecassoside et des Peptides, en tirant parti des niveaux élevés de confiance observés dans les secteurs de santé B2B pour valider les affirmations aux consommateurs. En affinant le contenu éducatif sur la stabilité des peptides et la prévention du photo-vieillissement à long terme, RIMAN peut consolider sa position face aux marques pharmaceutiques occidentales et aux concurrents émergents de K-beauty."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
